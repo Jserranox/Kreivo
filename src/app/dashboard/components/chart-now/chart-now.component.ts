@@ -13,11 +13,11 @@ export class ChartNowComponent implements OnInit {
   public config:any = {
     type: 'line',
     data: {
-      labels: ['6:30', '7:00', '7:30', '8:00', '2:05'],
+      labels: ['6:30', '7:00', '7:30', '8:00', '2:05'], //data tiempo
       datasets: [
         {
           label: 'Noise',
-          data: ['0','45','60','55','45'],
+          data: ['20','45','60','55','45'], // Data
           backgroundColor: 'red',
         },
       ]

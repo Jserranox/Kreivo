@@ -11,6 +11,10 @@ export const routes: Routes = [
     loadChildren: () => import('./dashboard/dashboard.route')
   },
   {
+    path: 'profile',
+    loadComponent: () => import('./shared/pages/profile-page/profile-page.component')
+  },
+  {
     path: '**',
     redirectTo: 'auth'
   }
