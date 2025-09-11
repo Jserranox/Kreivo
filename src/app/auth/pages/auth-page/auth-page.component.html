@@ -1,1 +1,24 @@
-<p>auth-page works!</p>,
+
+<div class="hero bg-base-200 min-h-screen">
+  <div class="hero-content flex-col lg:flex-row-reverse">
+    <div class="text-center lg:text-left">
+      <h1 class="text-5xl font-bold">Kreivo App</h1>
+      <p class="py-6">
+        Para mediar el ruido en las Aulas
+      </p>
+    </div>
+    <div class="card bg-amber-100 w-full max-w-sm shrink-0 shadow-2xl">
+      <div class="card-body">
+        <fieldset class="fieldset">
+          <label class="label">Code</label>
+          <input type="email" class="input" placeholder="Ingresa tu correo" />
+          <label class="label">Password</label>
+          <input type="password" class="input" placeholder="Password" />
+          <button
+            routerLink="/dashboard"
+            class="btn btn-neutral mt-4">Login</button>
+        </fieldset>
+      </div>
+    </div>
+  </div>
+</div>
