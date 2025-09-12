@@ -11,19 +11,20 @@
   <div class="drawer-side">
     <label for="my-drawer-3" aria-label="close sidebar" class="drawer-overlay"></label>
     <ul class="menu bg-base-200 min-h-full p-4">
-      @for (item of navbarItems(); track $index) {
-          <li>
-            <a
-            [routerLink]="item.route"
-            >
-              <i
-              [class]="item.icon"
-              >
-            </i>
-            {{ item.name}}
+        <li>
+          <a routerLink="/dashboard">
+          <i class="fa-solid fa-house"></i>
+          Home
+          </a>
+        </li>
+        <li>
+          <a
+          (click)="onLogout()"
+          >
+            <i class="fa-solid fa-arrow-right-from-bracket" ></i>
+            Cerrar Sesion
             </a>
-          </li>
-      }
+        </li>
     </ul>
   </div>
 </div>

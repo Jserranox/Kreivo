@@ -1,2 +1,11 @@
 
-<router-outlet />
+
+@if ( !finishedAuthCheck() ) {
+  <div class="w-screen h-screen flex justify-center items-center">
+    <span class="loading loading-bars loading-xl"></span>
+  </div>
+}
+
+@if ( finishedAuthCheck() ) {
+  <router-outlet />
+}
